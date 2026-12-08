@@ -17,11 +17,11 @@
     ],
     "type": "movie",
     "rating": {
-      "kp": 7.8,
+      "kp": 7.7,
       "imdb": 0
     },
     "votes": {
-      "kp": 5040,
+      "kp": 5347,
       "imdb": 0
     },
     "poster": {
@@ -52,7 +52,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10056,
+      "kp": 10274,
       "imdb": 0
     },
     "poster": {
@@ -83,7 +83,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 8123,
+      "kp": 8215,
       "imdb": 0
     },
     "poster": {
@@ -141,12 +141,12 @@
     ],
     "type": "movie",
     "rating": {
-      "kp": 8.2,
+      "kp": 8.1,
       "imdb": 8.7
     },
     "votes": {
-      "kp": 11415,
-      "imdb": 69706
+      "kp": 12936,
+      "imdb": 76777
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/0cfb1b5b-f036-4a40-b940-9bb41ef86b3d/600x900",
@@ -155,6 +155,37 @@
     "logo": null,
     "year": 2026,
     "ageRating": "18+",
+    "top250": null
+  },
+  {
+    "id": 13961423,
+    "name": "До встречи в Тоскане",
+    "alternativeName": "Before We Leave Tuscany",
+    "movieLength": 96,
+    "shortDescription": "Анна находит родственную душу на отдыхе в итальянской глубинке. Тёплая мелодрама в духе «Хорошего года»",
+    "genres": [
+      "мелодрама"
+    ],
+    "countries": [
+      "Венгрия",
+      "США"
+    ],
+    "type": "movie",
+    "rating": {
+      "kp": 7,
+      "imdb": 0
+    },
+    "votes": {
+      "kp": 5689,
+      "imdb": 0
+    },
+    "poster": {
+      "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/cd35ff39-f698-404c-8c55-9c6507f499bf/600x900",
+      "previewUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/cd35ff39-f698-404c-8c55-9c6507f499bf/300x450"
+    },
+    "logo": null,
+    "year": 2026,
+    "ageRating": "16+",
     "top250": null
   },
   {
@@ -176,7 +207,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 95217,
+      "kp": 95612,
       "imdb": 0
     },
     "poster": {
@@ -312,6 +343,38 @@
     "top250": null
   },
   {
+    "id": 13829071,
+    "name": "Сталин",
+    "alternativeName": "Сталин",
+    "movieLength": 48,
+    "shortDescription": "Послевоенное восстановление, ядерная гонка и поиски преемника. Историческая драма Владимира Бортко",
+    "genres": [
+      "биография",
+      "драма",
+      "история"
+    ],
+    "countries": [
+      "Россия"
+    ],
+    "type": "movie",
+    "rating": {
+      "kp": 6.2,
+      "imdb": 2.1
+    },
+    "votes": {
+      "kp": 5542,
+      "imdb": 89
+    },
+    "poster": {
+      "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/b2ba5d0b-b611-460e-b9e0-521ce263e080/600x900",
+      "previewUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/b2ba5d0b-b611-460e-b9e0-521ce263e080/300x450"
+    },
+    "logo": null,
+    "year": 2026,
+    "ageRating": "16+",
+    "top250": null
+  },
+  {
     "id": 13721074,
     "name": "Как устроен «Майкл»",
     "alternativeName": "Как устроен «Майкл»",
@@ -360,7 +423,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 61882,
+      "kp": 65085,
       "imdb": 0
     },
     "poster": {
@@ -393,8 +456,8 @@
       "imdb": 5
     },
     "votes": {
-      "kp": 25549,
-      "imdb": 867
+      "kp": 25810,
+      "imdb": 926
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/414f3568-e7fb-482d-b224-f09ab4ce858c/600x900",
@@ -424,7 +487,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 133568,
+      "kp": 136574,
       "imdb": 0
     },
     "poster": {
@@ -454,7 +517,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 105942,
+      "kp": 107767,
       "imdb": 0
     },
     "poster": {
@@ -488,8 +551,8 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 5586,
-      "imdb": 21321
+      "kp": 5736,
+      "imdb": 21640
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/d907e586-d607-4108-ae6f-ff60bf72e5ed/600x900",
@@ -551,7 +614,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 53872,
+      "kp": 53983,
       "imdb": 0
     },
     "poster": {
@@ -643,8 +706,8 @@
       "imdb": 3.7
     },
     "votes": {
-      "kp": 31844,
-      "imdb": 981
+      "kp": 33340,
+      "imdb": 1006
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/e90b809e-67a3-4c2f-9f45-1732e77716ed/600x900",
@@ -678,7 +741,7 @@
       "imdb": 4.9
     },
     "votes": {
-      "kp": 14455,
+      "kp": 14626,
       "imdb": 389
     },
     "poster": {
@@ -740,7 +803,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7773,
+      "kp": 7799,
       "imdb": 0
     },
     "poster": {
@@ -833,8 +896,8 @@
       "imdb": 7.2
     },
     "votes": {
-      "kp": 18628,
-      "imdb": 61485
+      "kp": 18707,
+      "imdb": 61643
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10853012/768b1edd-e2f4-449b-b38d-25a97390e669/600x900",
@@ -865,7 +928,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 54239,
+      "kp": 57906,
       "imdb": 0
     },
     "poster": {
@@ -927,8 +990,8 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 9511,
-      "imdb": 136
+      "kp": 9637,
+      "imdb": 139
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/4b303ff7-9c61-44ac-811c-f5b1f8a3392b/600x900",
@@ -959,8 +1022,8 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 8042,
-      "imdb": 450
+      "kp": 8719,
+      "imdb": 451
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/4925837e-66f3-4682-a675-fe6c07502019/600x900",
@@ -990,7 +1053,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 33054,
+      "kp": 33404,
       "imdb": 0
     },
     "poster": {
@@ -1051,7 +1114,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 20382,
+      "kp": 20466,
       "imdb": 0
     },
     "poster": {
@@ -1082,8 +1145,8 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 11055,
-      "imdb": 57618
+      "kp": 11134,
+      "imdb": 57812
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/856fe75d-da78-47a7-b2c8-c00dff18883d/600x900",
@@ -1112,7 +1175,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9187,
+      "kp": 9228,
       "imdb": 0
     },
     "poster": {
@@ -1143,7 +1206,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 73166,
+      "kp": 73734,
       "imdb": 0
     },
     "poster": {
@@ -1174,8 +1237,8 @@
       "imdb": 5.2
     },
     "votes": {
-      "kp": 46754,
-      "imdb": 765
+      "kp": 47685,
+      "imdb": 775
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/7c6861cc-4483-4a03-9dd2-c8fdb0db2afc/600x900",
@@ -1431,11 +1494,11 @@
     "type": "movie",
     "rating": {
       "kp": 6.5,
-      "imdb": 5.9
+      "imdb": 6
     },
     "votes": {
-      "kp": 16444,
-      "imdb": 1883
+      "kp": 16558,
+      "imdb": 1927
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/33ca9dfb-c14e-42cd-bd23-03900922f9d7/600x900",
@@ -1525,7 +1588,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 23532,
+      "kp": 25186,
       "imdb": 0
     },
     "poster": {
@@ -1745,7 +1808,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 14808,
+      "kp": 15032,
       "imdb": 0
     },
     "poster": {
@@ -1775,7 +1838,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 11222,
+      "kp": 11224,
       "imdb": 0
     },
     "poster": {
@@ -1835,7 +1898,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 145428,
+      "kp": 145790,
       "imdb": 0
     },
     "poster": {
@@ -1865,7 +1928,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 101060,
+      "kp": 101331,
       "imdb": 0
     },
     "poster": {
@@ -1896,7 +1959,7 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 64557,
+      "kp": 64764,
       "imdb": 75
     },
     "poster": {
@@ -1927,7 +1990,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 71387,
+      "kp": 71712,
       "imdb": 0
     },
     "poster": {
@@ -1962,7 +2025,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 57789,
+      "kp": 58042,
       "imdb": 442
     },
     "poster": {
@@ -2056,8 +2119,8 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 10599,
-      "imdb": 1092
+      "kp": 10921,
+      "imdb": 1103
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/105baf92-e112-4091-be89-1eb08bac09ae/600x900",
@@ -2088,7 +2151,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 96718,
+      "kp": 97413,
       "imdb": 0
     },
     "poster": {
@@ -2119,7 +2182,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 12436,
+      "kp": 12518,
       "imdb": 0
     },
     "poster": {
@@ -2150,7 +2213,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 26588,
+      "kp": 26844,
       "imdb": 23
     },
     "poster": {
@@ -2180,7 +2243,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 97242,
+      "kp": 97530,
       "imdb": 0
     },
     "poster": {
@@ -2212,7 +2275,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7638,
+      "kp": 7684,
       "imdb": 0
     },
     "poster": {
@@ -2243,7 +2306,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 8534,
+      "kp": 15803,
       "imdb": 0
     },
     "poster": {
@@ -2335,7 +2398,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 58752,
+      "kp": 58872,
       "imdb": 0
     },
     "poster": {
@@ -2365,7 +2428,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9836,
+      "kp": 9867,
       "imdb": 0
     },
     "poster": {
@@ -2396,7 +2459,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 30521,
+      "kp": 30566,
       "imdb": 0
     },
     "poster": {
@@ -2457,7 +2520,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10886,
+      "kp": 10983,
       "imdb": 0
     },
     "poster": {
@@ -2487,12 +2550,12 @@
     ],
     "type": "movie",
     "rating": {
-      "kp": 7.6,
-      "imdb": 7.3
+      "kp": 7.5,
+      "imdb": 7.2
     },
     "votes": {
-      "kp": 13905,
-      "imdb": 14901
+      "kp": 15291,
+      "imdb": 16230
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/98bd0126-766c-4c69-a43d-4d782ee65a44/600x900",
@@ -2551,7 +2614,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 38947,
+      "kp": 39452,
       "imdb": 0
     },
     "poster": {
@@ -2645,7 +2708,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 77981,
+      "kp": 78282,
       "imdb": 0
     },
     "poster": {
@@ -2675,7 +2738,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 100109,
+      "kp": 100480,
       "imdb": 0
     },
     "poster": {
@@ -2706,7 +2769,7 @@
       "imdb": 5.1
     },
     "votes": {
-      "kp": 10922,
+      "kp": 10978,
       "imdb": 536
     },
     "poster": {
@@ -2736,7 +2799,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 45197,
+      "kp": 45355,
       "imdb": 0
     },
     "poster": {
@@ -2767,7 +2830,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 15134,
+      "kp": 15190,
       "imdb": 0
     },
     "poster": {
@@ -2800,7 +2863,7 @@
       "imdb": 5.3
     },
     "votes": {
-      "kp": 37500,
+      "kp": 37603,
       "imdb": 281
     },
     "poster": {
@@ -2865,7 +2928,7 @@
       "imdb": 7.2
     },
     "votes": {
-      "kp": 23174,
+      "kp": 23292,
       "imdb": 312
     },
     "poster": {
@@ -2896,7 +2959,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 35129,
+      "kp": 35150,
       "imdb": 0
     },
     "poster": {
@@ -2959,8 +3022,8 @@
       "imdb": 4.3
     },
     "votes": {
-      "kp": 28845,
-      "imdb": 6589
+      "kp": 28892,
+      "imdb": 6603
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/def96256-8bee-4a3e-b8be-63850dc34e8a/600x900",
@@ -3085,7 +3148,7 @@
       "imdb": 8.9
     },
     "votes": {
-      "kp": 7154,
+      "kp": 7152,
       "imdb": 126
     },
     "poster": {
@@ -3117,7 +3180,7 @@
       "imdb": 8.8
     },
     "votes": {
-      "kp": 6589,
+      "kp": 6590,
       "imdb": 2300
     },
     "poster": {
@@ -3150,7 +3213,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 83480,
+      "kp": 83987,
       "imdb": 0
     },
     "poster": {
@@ -3182,8 +3245,8 @@
       "imdb": 5.6
     },
     "votes": {
-      "kp": 56610,
-      "imdb": 5408
+      "kp": 57657,
+      "imdb": 5409
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10953618/cde2385d-6174-435e-b9f2-34ef7a9de60d/600x900",
@@ -3212,7 +3275,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6093,
+      "kp": 6097,
       "imdb": 0
     },
     "poster": {
@@ -3275,7 +3338,7 @@
       "imdb": 6
     },
     "votes": {
-      "kp": 6340,
+      "kp": 6341,
       "imdb": 7000
     },
     "poster": {
@@ -3468,7 +3531,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 5349,
+      "kp": 5352,
       "imdb": 27000
     },
     "poster": {
@@ -3500,7 +3563,7 @@
       "imdb": 6.1
     },
     "votes": {
-      "kp": 5204,
+      "kp": 5232,
       "imdb": 27
     },
     "poster": {
@@ -3532,7 +3595,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 11872,
+      "kp": 11881,
       "imdb": 3700
     },
     "poster": {
@@ -3595,8 +3658,8 @@
       "imdb": 5.3
     },
     "votes": {
-      "kp": 70390,
-      "imdb": 4635
+      "kp": 70395,
+      "imdb": 4638
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/71a2e48d-80be-4a42-b134-ffb68b48fa0e/600x900",
@@ -3627,7 +3690,7 @@
       "imdb": 5.1
     },
     "votes": {
-      "kp": 6058,
+      "kp": 6077,
       "imdb": 608
     },
     "poster": {
@@ -3659,7 +3722,7 @@
       "imdb": 6.5
     },
     "votes": {
-      "kp": 5727,
+      "kp": 5734,
       "imdb": 2200
     },
     "poster": {
@@ -3691,7 +3754,7 @@
       "imdb": 6.5
     },
     "votes": {
-      "kp": 24851,
+      "kp": 24853,
       "imdb": 1200
     },
     "poster": {
@@ -3722,7 +3785,7 @@
       "imdb": 5.3
     },
     "votes": {
-      "kp": 84895,
+      "kp": 84931,
       "imdb": 532
     },
     "poster": {
@@ -3759,7 +3822,7 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 64165,
+      "kp": 64237,
       "imdb": 3800
     },
     "poster": {
@@ -3854,8 +3917,8 @@
       "imdb": 6.5
     },
     "votes": {
-      "kp": 628985,
-      "imdb": 53699
+      "kp": 629317,
+      "imdb": 53720
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1898899/c456643c-84fc-4b24-a288-668e3afa95fc/600x900",
@@ -3885,7 +3948,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 7093,
+      "kp": 7095,
       "imdb": 10000
     },
     "poster": {
@@ -3949,7 +4012,7 @@
       "imdb": 5.8
     },
     "votes": {
-      "kp": 122674,
+      "kp": 122691,
       "imdb": 42000
     },
     "poster": {
@@ -3979,7 +4042,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6328,
+      "kp": 6329,
       "imdb": 0
     },
     "poster": {
@@ -4039,7 +4102,7 @@
       "imdb": 4.9
     },
     "votes": {
-      "kp": 6879,
+      "kp": 6891,
       "imdb": 289
     },
     "poster": {
@@ -4070,7 +4133,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 78839,
+      "kp": 78981,
       "imdb": 0
     },
     "poster": {
@@ -4101,7 +4164,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 48412,
+      "kp": 48415,
       "imdb": 0
     },
     "poster": {
@@ -4167,7 +4230,7 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 23983,
+      "kp": 23993,
       "imdb": 13125
     },
     "poster": {
@@ -4200,8 +4263,8 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 20092,
-      "imdb": 108675
+      "kp": 20129,
+      "imdb": 108754
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1898899/387970be-7878-48dd-8aa8-c3b59cecf419/600x900",
@@ -4232,7 +4295,7 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 7234,
+      "kp": 7235,
       "imdb": 667
     },
     "poster": {
@@ -4263,7 +4326,7 @@
       "imdb": 4.7
     },
     "votes": {
-      "kp": 18840,
+      "kp": 18871,
       "imdb": 858
     },
     "poster": {
@@ -4303,8 +4366,8 @@
       "imdb": 7.2
     },
     "votes": {
-      "kp": 434655,
-      "imdb": 222544
+      "kp": 434924,
+      "imdb": 222613
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/947395dd-db55-4eb2-a90e-4a25a5b66287/600x900",
@@ -4335,7 +4398,7 @@
       "imdb": 4.6
     },
     "votes": {
-      "kp": 82446,
+      "kp": 82589,
       "imdb": 13000
     },
     "poster": {
@@ -4369,8 +4432,8 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 84728,
-      "imdb": 99926
+      "kp": 84773,
+      "imdb": 99961
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/9d781c44-1351-4818-ad9c-065911a120c4/600x900",
@@ -4430,7 +4493,7 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 115521,
+      "kp": 115525,
       "imdb": 2300
     },
     "poster": {
@@ -4463,7 +4526,7 @@
       "imdb": 6
     },
     "votes": {
-      "kp": 38891,
+      "kp": 38937,
       "imdb": 29000
     },
     "poster": {
@@ -4491,11 +4554,11 @@
     ],
     "type": "movie",
     "rating": {
-      "kp": 6.2,
+      "kp": 6.1,
       "imdb": 5.5
     },
     "votes": {
-      "kp": 5738,
+      "kp": 5745,
       "imdb": 492
     },
     "poster": {
@@ -4555,7 +4618,7 @@
       "imdb": 6.1
     },
     "votes": {
-      "kp": 26994,
+      "kp": 27024,
       "imdb": 1400
     },
     "poster": {
@@ -4621,8 +4684,8 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 31550,
-      "imdb": 110086
+      "kp": 31594,
+      "imdb": 110116
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703959/f044bef5-08f8-422a-b099-0baa94c8c784/600x900",
@@ -4653,7 +4716,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 11811,
+      "kp": 11814,
       "imdb": 33000
     },
     "poster": {
@@ -4718,8 +4781,8 @@
       "imdb": 7.8
     },
     "votes": {
-      "kp": 97237,
-      "imdb": 180873
+      "kp": 97378,
+      "imdb": 180987
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/659281fe-87d1-459b-9c0b-66dde5a21674/600x900",
@@ -4780,8 +4843,8 @@
       "imdb": 6
     },
     "votes": {
-      "kp": 250041,
-      "imdb": 1137
+      "kp": 250312,
+      "imdb": 1140
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/b1193d3d-27e0-429b-a099-247d97f6e5c1/600x900",
@@ -4811,7 +4874,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 145081,
+      "kp": 145191,
       "imdb": 0
     },
     "poster": {
@@ -4843,7 +4906,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 10114,
+      "kp": 10134,
       "imdb": 138
     },
     "poster": {
@@ -4873,7 +4936,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 63344,
+      "kp": 63366,
       "imdb": 0
     },
     "poster": {
@@ -4906,7 +4969,7 @@
       "imdb": 5.8
     },
     "votes": {
-      "kp": 15293,
+      "kp": 15296,
       "imdb": 66000
     },
     "poster": {
@@ -4938,7 +5001,7 @@
       "imdb": 5.8
     },
     "votes": {
-      "kp": 53340,
+      "kp": 53350,
       "imdb": 25000
     },
     "poster": {
@@ -4971,7 +5034,7 @@
       "imdb": 8.3
     },
     "votes": {
-      "kp": 6117,
+      "kp": 6122,
       "imdb": 138000
     },
     "poster": {
@@ -5003,8 +5066,8 @@
       "imdb": 5.7
     },
     "votes": {
-      "kp": 121812,
-      "imdb": 226
+      "kp": 122167,
+      "imdb": 227
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/f525a186-a997-487a-8b20-cde6e4452de6/600x900",
@@ -5033,7 +5096,7 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 22867,
+      "kp": 22903,
       "imdb": 1000
     },
     "poster": {
@@ -5095,7 +5158,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 5976,
+      "kp": 5986,
       "imdb": 23
     },
     "poster": {
@@ -5130,8 +5193,8 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 199331,
-      "imdb": 79033
+      "kp": 199366,
+      "imdb": 79089
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1629390/a8cf8b09-d5a9-455b-b282-e680222d459a/600x900",
@@ -5162,7 +5225,7 @@
       "imdb": 7
     },
     "votes": {
-      "kp": 90886,
+      "kp": 90923,
       "imdb": 18000
     },
     "poster": {
@@ -5194,7 +5257,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 95680,
+      "kp": 95726,
       "imdb": 0
     },
     "poster": {
@@ -5224,7 +5287,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 12043,
+      "kp": 12056,
       "imdb": 0
     },
     "poster": {
@@ -5256,8 +5319,8 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 189796,
-      "imdb": 538712
+      "kp": 189892,
+      "imdb": 538882
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4716873/712ebe90-3ea1-4e57-a286-afef4aec004e/600x900",
@@ -5350,7 +5413,7 @@
       "imdb": 5.6
     },
     "votes": {
-      "kp": 11501,
+      "kp": 11503,
       "imdb": 2700
     },
     "poster": {
@@ -5416,7 +5479,7 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 153447,
+      "kp": 153562,
       "imdb": 1500
     },
     "poster": {
@@ -5447,7 +5510,7 @@
       "imdb": 5.8
     },
     "votes": {
-      "kp": 32576,
+      "kp": 32598,
       "imdb": 342
     },
     "poster": {
@@ -5542,7 +5605,7 @@
       "imdb": 4.2
     },
     "votes": {
-      "kp": 29800,
+      "kp": 29817,
       "imdb": 11000
     },
     "poster": {
@@ -5575,7 +5638,7 @@
       "imdb": 4.5
     },
     "votes": {
-      "kp": 41219,
+      "kp": 41238,
       "imdb": 286
     },
     "poster": {
@@ -5605,7 +5668,7 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 39120,
+      "kp": 39122,
       "imdb": 2300
     },
     "poster": {
@@ -5638,8 +5701,8 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 331306,
-      "imdb": 687414
+      "kp": 331401,
+      "imdb": 687616
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/9c7a6c39-a9fc-4c15-a634-ada778f7b86c/600x900",
@@ -5670,8 +5733,8 @@
       "imdb": 6.5
     },
     "votes": {
-      "kp": 520164,
-      "imdb": 106622
+      "kp": 520973,
+      "imdb": 106656
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/7256e155-6004-4355-a542-a881607eefe4/600x900",
@@ -5732,7 +5795,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 22415,
+      "kp": 22417,
       "imdb": 0
     },
     "poster": {
@@ -5792,7 +5855,7 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 116840,
+      "kp": 116842,
       "imdb": 4604
     },
     "poster": {
@@ -5823,7 +5886,7 @@
       "imdb": 5.2
     },
     "votes": {
-      "kp": 26221,
+      "kp": 26226,
       "imdb": 168
     },
     "poster": {
@@ -5855,7 +5918,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6623,
+      "kp": 6628,
       "imdb": 0
     },
     "poster": {
@@ -5887,7 +5950,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6080,
+      "kp": 6093,
       "imdb": 0
     },
     "poster": {
@@ -5917,7 +5980,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 35666,
+      "kp": 36006,
       "imdb": 0
     },
     "poster": {
@@ -5951,7 +6014,7 @@
       "imdb": 6.5
     },
     "votes": {
-      "kp": 19412,
+      "kp": 19414,
       "imdb": 109000
     },
     "poster": {
@@ -5983,7 +6046,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 20949,
+      "kp": 20966,
       "imdb": 0
     },
     "poster": {
@@ -6015,7 +6078,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 47774,
+      "kp": 47859,
       "imdb": 0
     },
     "poster": {
@@ -6077,8 +6140,8 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 90876,
-      "imdb": 3197
+      "kp": 91032,
+      "imdb": 3206
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/276866e0-96f2-457e-9c1f-b98728f2af38/600x900",
@@ -6108,7 +6171,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7876,
+      "kp": 7877,
       "imdb": 0
     },
     "poster": {
@@ -6169,7 +6232,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 32873,
+      "kp": 32907,
       "imdb": 0
     },
     "poster": {
@@ -6199,7 +6262,7 @@
       "imdb": 4.7
     },
     "votes": {
-      "kp": 13105,
+      "kp": 13140,
       "imdb": 493
     },
     "poster": {
@@ -6231,7 +6294,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 27320,
+      "kp": 27322,
       "imdb": 2400
     },
     "poster": {
@@ -6296,7 +6359,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 12266,
+      "kp": 12268,
       "imdb": 94000
     },
     "poster": {
@@ -6326,7 +6389,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 16973,
+      "kp": 16988,
       "imdb": 46
     },
     "poster": {
@@ -6356,7 +6419,7 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 12209,
+      "kp": 12248,
       "imdb": 15
     },
     "poster": {
@@ -6389,7 +6452,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 24761,
+      "kp": 24763,
       "imdb": 2500
     },
     "poster": {
@@ -6420,7 +6483,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 67321,
+      "kp": 67492,
       "imdb": 264
     },
     "poster": {
@@ -6452,7 +6515,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 25333,
+      "kp": 25332,
       "imdb": 20000
     },
     "poster": {
@@ -6484,8 +6547,8 @@
       "imdb": 6
     },
     "votes": {
-      "kp": 702811,
-      "imdb": 1584
+      "kp": 703421,
+      "imdb": 1588
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/e67acc36-dc80-4c2c-ba64-426f8a2ae073/600x900",
@@ -6515,7 +6578,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9125,
+      "kp": 9131,
       "imdb": 0
     },
     "poster": {
@@ -6580,7 +6643,7 @@
       "imdb": 5.3
     },
     "votes": {
-      "kp": 23273,
+      "kp": 23301,
       "imdb": 3100
     },
     "poster": {
@@ -6614,7 +6677,7 @@
       "imdb": 7.2
     },
     "votes": {
-      "kp": 55849,
+      "kp": 55861,
       "imdb": 130796
     },
     "poster": {
@@ -6646,7 +6709,7 @@
       "imdb": 5.7
     },
     "votes": {
-      "kp": 49572,
+      "kp": 49575,
       "imdb": 675
     },
     "poster": {
@@ -6709,7 +6772,7 @@
       "imdb": 6
     },
     "votes": {
-      "kp": 25735,
+      "kp": 25788,
       "imdb": 2000
     },
     "poster": {
@@ -6740,7 +6803,7 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 5136,
+      "kp": 5137,
       "imdb": 6000
     },
     "poster": {
@@ -6778,7 +6841,7 @@
       "imdb": 5.9
     },
     "votes": {
-      "kp": 37159,
+      "kp": 37174,
       "imdb": 35000
     },
     "poster": {
@@ -6810,7 +6873,7 @@
       "imdb": 5.4
     },
     "votes": {
-      "kp": 76663,
+      "kp": 76741,
       "imdb": 1100
     },
     "poster": {
@@ -6840,7 +6903,7 @@
       "imdb": 5.8
     },
     "votes": {
-      "kp": 24890,
+      "kp": 24994,
       "imdb": 57
     },
     "poster": {
@@ -6874,7 +6937,7 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 5053,
+      "kp": 5057,
       "imdb": 178
     },
     "poster": {
@@ -6905,7 +6968,7 @@
       "imdb": 5.9
     },
     "votes": {
-      "kp": 13304,
+      "kp": 13308,
       "imdb": 1400
     },
     "poster": {
@@ -6935,7 +6998,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 199762,
+      "kp": 200154,
       "imdb": 0
     },
     "poster": {
@@ -7000,8 +7063,8 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 36090,
-      "imdb": 11256
+      "kp": 38258,
+      "imdb": 11532
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/e52f94a5-35fa-45ea-888c-5a76b2413d76/600x900",
@@ -7121,7 +7184,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 79560,
+      "kp": 79578,
       "imdb": 1351
     },
     "poster": {
@@ -7152,7 +7215,7 @@
       "imdb": 4.5
     },
     "votes": {
-      "kp": 129838,
+      "kp": 130019,
       "imdb": 1893
     },
     "poster": {
@@ -7186,7 +7249,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 112851,
+      "kp": 112959,
       "imdb": 2481
     },
     "poster": {
@@ -7217,7 +7280,7 @@
       "imdb": 6.1
     },
     "votes": {
-      "kp": 23719,
+      "kp": 23733,
       "imdb": 236
     },
     "poster": {
@@ -7280,7 +7343,7 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 5731,
+      "kp": 5732,
       "imdb": 70000
     },
     "poster": {
@@ -7310,7 +7373,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 26887,
+      "kp": 26894,
       "imdb": 0
     },
     "poster": {
@@ -7342,7 +7405,7 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 16576,
+      "kp": 16613,
       "imdb": 2700
     },
     "poster": {
@@ -7405,8 +7468,8 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 1351651,
-      "imdb": 2138
+      "kp": 1352517,
+      "imdb": 2140
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/907e3552-9a1e-48d1-8a01-d013a76a8343/600x900",
@@ -7467,7 +7530,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 49917,
+      "kp": 49988,
       "imdb": 0
     },
     "poster": {
@@ -7563,7 +7626,7 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 16566,
+      "kp": 16605,
       "imdb": 9200
     },
     "poster": {
@@ -7594,7 +7657,7 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 7011,
+      "kp": 7013,
       "imdb": 42000
     },
     "poster": {
@@ -7659,7 +7722,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 93955,
+      "kp": 94298,
       "imdb": 0
     },
     "poster": {
@@ -7692,8 +7755,8 @@
       "imdb": 6.1
     },
     "votes": {
-      "kp": 39802,
-      "imdb": 54531
+      "kp": 39839,
+      "imdb": 54611
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/30a4c46e-dc75-46b5-aed8-35f69d8d295a/600x900",
@@ -7757,8 +7820,8 @@
       "imdb": 7.7
     },
     "votes": {
-      "kp": 637131,
-      "imdb": 667832
+      "kp": 637270,
+      "imdb": 668035
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10671298/5a114ee7-3a48-4edb-8693-b1e769fb006e/600x900",
@@ -7830,71 +7893,6 @@
     "top250": null
   },
   {
-    "id": 1321188,
-    "name": "Очень странный пришелец",
-    "alternativeName": "Psycho Goreman",
-    "movieLength": 95,
-    "shortDescription": "Злобный инопланетянин становится марионеткой в руках вздорной девчонки. Комедийный хоррор в эстетике 1980-х",
-    "genres": [
-      "ужасы",
-      "комедия",
-      "фантастика"
-    ],
-    "countries": [
-      "Канада"
-    ],
-    "type": "movie",
-    "rating": {
-      "kp": 6.1,
-      "imdb": 6.3
-    },
-    "votes": {
-      "kp": 7684,
-      "imdb": 17000
-    },
-    "poster": {
-      "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/f4015a5a-69c0-4121-8763-85cff5569bf3/600x900",
-      "previewUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/f4015a5a-69c0-4121-8763-85cff5569bf3/300x450"
-    },
-    "logo": null,
-    "year": 2020,
-    "ageRating": "18+",
-    "top250": null
-  },
-  {
-    "id": 1321101,
-    "name": "К югу от рая",
-    "alternativeName": "South of Heaven",
-    "movieLength": 120,
-    "shortDescription": "Чтобы позаботиться об умирающей подруге, бывший заключенный берется за старое. Драма с Джейсоном Судейкисом",
-    "genres": [
-      "триллер",
-      "драма",
-      "криминал"
-    ],
-    "countries": [
-      "Великобритания",
-      "США"
-    ],
-    "type": "movie",
-    "rating": {
-      "kp": 6.4,
-      "imdb": 5.8
-    },
-    "votes": {
-      "kp": 8892,
-      "imdb": 2500
-    },
-    "poster": {
-      "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/90204b44-fd87-46d4-9999-a26cbbbd74dd/600x900",
-      "previewUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/90204b44-fd87-46d4-9999-a26cbbbd74dd/300x450"
-    },
-    "logo": "https://image.tmdb.org/t/p/original/nuM9Rq8pAfRIjpEGUHW9uch2rlM.png",
-    "year": 2021,
-    "ageRating": "18+",
-    "top250": null
-  },
-  {
     "id": 14610135,
     "name": "Тело",
     "alternativeName": "The Body",
@@ -7916,8 +7914,8 @@
       "imdb": 7.3
     },
     "votes": {
-      "kp": 6488,
-      "imdb": 27325
+      "kp": 7277,
+      "imdb": 29197
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/ccc3bdf4-32ec-4384-8e74-2c80c03005ee/600x900",
@@ -7946,7 +7944,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 155121,
+      "kp": 158979,
       "imdb": 0
     },
     "poster": {
@@ -8008,7 +8006,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 19768,
+      "kp": 20900,
       "imdb": 0
     },
     "poster": {
@@ -8039,7 +8037,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5825,
+      "kp": 5916,
       "imdb": 0
     },
     "poster": {
@@ -8069,7 +8067,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 47531,
+      "kp": 49175,
       "imdb": 0
     },
     "poster": {
@@ -8100,7 +8098,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 38855,
+      "kp": 39457,
       "imdb": 0
     },
     "poster": {
@@ -8126,11 +8124,11 @@
     ],
     "type": "tv-series",
     "rating": {
-      "kp": 7,
+      "kp": 7.1,
       "imdb": 0
     },
     "votes": {
-      "kp": 9639,
+      "kp": 11436,
       "imdb": 0
     },
     "poster": {
@@ -8160,7 +8158,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 17110,
+      "kp": 17390,
       "imdb": 0
     },
     "poster": {
@@ -8190,7 +8188,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 13501,
+      "kp": 13614,
       "imdb": 0
     },
     "poster": {
@@ -8221,7 +8219,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 24627,
+      "kp": 24950,
       "imdb": 0
     },
     "poster": {
@@ -8253,8 +8251,8 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 11609,
-      "imdb": 38883
+      "kp": 11693,
+      "imdb": 39205
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/ba698adf-2fcb-453c-afe4-59f5d5aafefa/600x900",
@@ -8284,7 +8282,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 45172,
+      "kp": 45653,
       "imdb": 0
     },
     "poster": {
@@ -8318,7 +8316,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 25009,
+      "kp": 25947,
       "imdb": 0
     },
     "poster": {
@@ -8349,7 +8347,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9852,
+      "kp": 9857,
       "imdb": 0
     },
     "poster": {
@@ -8382,7 +8380,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 18226,
+      "kp": 18490,
       "imdb": 0
     },
     "poster": {
@@ -8445,7 +8443,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 24780,
+      "kp": 25016,
       "imdb": 0
     },
     "poster": {
@@ -8476,7 +8474,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9689,
+      "kp": 9728,
       "imdb": 0
     },
     "poster": {
@@ -8508,7 +8506,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10763,
+      "kp": 10979,
       "imdb": 0
     },
     "poster": {
@@ -8569,7 +8567,7 @@
       "imdb": 7.7
     },
     "votes": {
-      "kp": 8004,
+      "kp": 8018,
       "imdb": 659
     },
     "poster": {
@@ -8600,7 +8598,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 565522,
+      "kp": 570723,
       "imdb": 0
     },
     "poster": {
@@ -8665,8 +8663,8 @@
       "imdb": 7.8
     },
     "votes": {
-      "kp": 9761,
-      "imdb": 36696
+      "kp": 9832,
+      "imdb": 36900
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/584729e4-f025-4c57-ab34-ccb8e51dbf98/600x900",
@@ -8696,7 +8694,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 24957,
+      "kp": 25325,
       "imdb": 0
     },
     "poster": {
@@ -8729,7 +8727,7 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 5558,
+      "kp": 5567,
       "imdb": 805
     },
     "poster": {
@@ -8759,8 +8757,8 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 6152,
-      "imdb": 461
+      "kp": 6183,
+      "imdb": 465
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/6cae30b5-8968-4ef1-bc9f-73d1697b6949/600x900",
@@ -8789,7 +8787,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10724,
+      "kp": 10746,
       "imdb": 0
     },
     "poster": {
@@ -8820,7 +8818,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 22558,
+      "kp": 22659,
       "imdb": 0
     },
     "poster": {
@@ -8850,7 +8848,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 65684,
+      "kp": 67808,
       "imdb": 0
     },
     "poster": {
@@ -8882,7 +8880,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9214,
+      "kp": 9394,
       "imdb": 0
     },
     "poster": {
@@ -8975,7 +8973,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 48983,
+      "kp": 49133,
       "imdb": 0
     },
     "poster": {
@@ -9037,7 +9035,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 20613,
+      "kp": 20745,
       "imdb": 0
     },
     "poster": {
@@ -9068,7 +9066,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 20004,
+      "kp": 20118,
       "imdb": 0
     },
     "poster": {
@@ -9099,7 +9097,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 112222,
+      "kp": 112853,
       "imdb": 0
     },
     "poster": {
@@ -9129,7 +9127,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 27164,
+      "kp": 27246,
       "imdb": 76
     },
     "poster": {
@@ -9160,7 +9158,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 40774,
+      "kp": 41478,
       "imdb": 0
     },
     "poster": {
@@ -9193,7 +9191,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7513,
+      "kp": 7517,
       "imdb": 0
     },
     "poster": {
@@ -9224,7 +9222,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 13217,
+      "kp": 13311,
       "imdb": 0
     },
     "poster": {
@@ -9255,8 +9253,8 @@
       "imdb": 7.8
     },
     "votes": {
-      "kp": 63196,
-      "imdb": 61990
+      "kp": 63332,
+      "imdb": 62132
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/4049c2c0-e26c-44f4-9591-7f7a04f2a7eb/600x900",
@@ -9315,7 +9313,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5020,
+      "kp": 5025,
       "imdb": 0
     },
     "poster": {
@@ -9347,8 +9345,8 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 8120,
-      "imdb": 9418
+      "kp": 8146,
+      "imdb": 9439
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703859/518564f7-e787-4e37-8daa-09b3c0663003/600x900",
@@ -9380,7 +9378,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 293974,
+      "kp": 294872,
       "imdb": 0
     },
     "poster": {
@@ -9412,8 +9410,8 @@
       "imdb": 8.2
     },
     "votes": {
-      "kp": 8578,
-      "imdb": 1829
+      "kp": 8610,
+      "imdb": 1846
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10900341/2514597a-2913-45c3-9d56-ad1bdc863245/600x900",
@@ -9444,7 +9442,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 16157,
+      "kp": 16185,
       "imdb": 0
     },
     "poster": {
@@ -9477,7 +9475,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 39880,
+      "kp": 39965,
       "imdb": 0
     },
     "poster": {
@@ -9509,7 +9507,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5273,
+      "kp": 5280,
       "imdb": 0
     },
     "poster": {
@@ -9540,7 +9538,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 13040,
+      "kp": 13194,
       "imdb": 0
     },
     "poster": {
@@ -9572,7 +9570,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 70278,
+      "kp": 70602,
       "imdb": 0
     },
     "poster": {
@@ -9602,8 +9600,8 @@
       "imdb": 8.3
     },
     "votes": {
-      "kp": 6872,
-      "imdb": 11444
+      "kp": 6904,
+      "imdb": 11542
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/029e4628-4ef3-4881-b7f0-20ce80383565/600x900",
@@ -9629,11 +9627,11 @@
     ],
     "type": "tv-series",
     "rating": {
-      "kp": 7.8,
+      "kp": 7.9,
       "imdb": 0
     },
     "votes": {
-      "kp": 37205,
+      "kp": 37674,
       "imdb": 0
     },
     "poster": {
@@ -9663,7 +9661,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 21272,
+      "kp": 21612,
       "imdb": 0
     },
     "poster": {
@@ -9694,7 +9692,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 15542,
+      "kp": 16171,
       "imdb": 0
     },
     "poster": {
@@ -9725,7 +9723,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9461,
+      "kp": 9596,
       "imdb": 0
     },
     "poster": {
@@ -9755,7 +9753,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 29685,
+      "kp": 30107,
       "imdb": 0
     },
     "poster": {
@@ -9785,7 +9783,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 15989,
+      "kp": 16155,
       "imdb": 0
     },
     "poster": {
@@ -9940,8 +9938,8 @@
       "imdb": 4.8
     },
     "votes": {
-      "kp": 25878,
-      "imdb": 1384
+      "kp": 27639,
+      "imdb": 1404
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10809116/4c166ec7-7044-41c7-803a-1cdd171b8cfe/600x900",
@@ -9970,7 +9968,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 35184,
+      "kp": 35358,
       "imdb": 0
     },
     "poster": {
@@ -10000,7 +9998,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 15844,
+      "kp": 15942,
       "imdb": 0
     },
     "poster": {
@@ -10030,7 +10028,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 443875,
+      "kp": 445804,
       "imdb": 0
     },
     "poster": {
@@ -10059,11 +10057,11 @@
     ],
     "type": "tv-series",
     "rating": {
-      "kp": 7.8,
+      "kp": 7.9,
       "imdb": 0
     },
     "votes": {
-      "kp": 75246,
+      "kp": 75695,
       "imdb": 0
     },
     "poster": {
@@ -10093,7 +10091,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6876,
+      "kp": 6884,
       "imdb": 0
     },
     "poster": {
@@ -10124,8 +10122,8 @@
       "imdb": 8.5
     },
     "votes": {
-      "kp": 7204,
-      "imdb": 2406
+      "kp": 7361,
+      "imdb": 2428
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/37860f38-dd69-475c-bf6a-21443fc727cb/600x900",
@@ -10155,7 +10153,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 12613,
+      "kp": 12650,
       "imdb": 0
     },
     "poster": {
@@ -10187,7 +10185,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 59023,
+      "kp": 59057,
       "imdb": 0
     },
     "poster": {
@@ -10220,7 +10218,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 126686,
+      "kp": 129030,
       "imdb": 0
     },
     "poster": {
@@ -10230,6 +10228,37 @@
     "logo": null,
     "year": 2026,
     "ageRating": "16+",
+    "top250": null
+  },
+  {
+    "id": 11215446,
+    "name": "Каменская. Перезагрузка",
+    "alternativeName": "Каменская. Перезагрузка",
+    "movieLength": null,
+    "shortDescription": "Чужие тайны — её личное дело. Юлия Хлынина и Елена Яковлева в современной версии легендарного детектива",
+    "genres": [
+      "детектив",
+      "криминал"
+    ],
+    "countries": [
+      "Россия"
+    ],
+    "type": "tv-series",
+    "rating": {
+      "kp": 7,
+      "imdb": 0
+    },
+    "votes": {
+      "kp": 6489,
+      "imdb": 0
+    },
+    "poster": {
+      "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/7bddf302-e739-4923-98d5-9969e2b84180/600x900",
+      "previewUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/7bddf302-e739-4923-98d5-9969e2b84180/300x450"
+    },
+    "logo": null,
+    "year": 2026,
+    "ageRating": "18+",
     "top250": null
   },
   {
@@ -10251,7 +10280,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7175,
+      "kp": 7322,
       "imdb": 0
     },
     "poster": {
@@ -10281,7 +10310,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 109628,
+      "kp": 109800,
       "imdb": 0
     },
     "poster": {
@@ -10311,7 +10340,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 29135,
+      "kp": 33692,
       "imdb": 0
     },
     "poster": {
@@ -10337,11 +10366,11 @@
     ],
     "type": "tv-series",
     "rating": {
-      "kp": 8.1,
+      "kp": 8.2,
       "imdb": 0
     },
     "votes": {
-      "kp": 5501,
+      "kp": 5522,
       "imdb": 0
     },
     "poster": {
@@ -10371,8 +10400,8 @@
       "imdb": 6.5
     },
     "votes": {
-      "kp": 65111,
-      "imdb": 825
+      "kp": 65516,
+      "imdb": 826
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10703959/a382ab78-357f-47bd-a704-7afdde6e1450/600x900",
@@ -10402,7 +10431,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6007,
+      "kp": 6020,
       "imdb": 0
     },
     "poster": {
@@ -10432,7 +10461,7 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 7521,
+      "kp": 7533,
       "imdb": 2400
     },
     "poster": {
@@ -10462,7 +10491,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 11765,
+      "kp": 11770,
       "imdb": 0
     },
     "poster": {
@@ -10492,7 +10521,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 16449,
+      "kp": 16453,
       "imdb": 0
     },
     "poster": {
@@ -10623,7 +10652,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 207698,
+      "kp": 207705,
       "imdb": 0
     },
     "poster": {
@@ -10687,7 +10716,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10773,
+      "kp": 10795,
       "imdb": 0
     },
     "poster": {
@@ -10777,7 +10806,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 17092,
+      "kp": 17094,
       "imdb": 69
     },
     "poster": {
@@ -10807,7 +10836,7 @@
       "imdb": 8.2
     },
     "votes": {
-      "kp": 20650,
+      "kp": 20657,
       "imdb": 328
     },
     "poster": {
@@ -10898,7 +10927,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 13691,
+      "kp": 13705,
       "imdb": 0
     },
     "poster": {
@@ -10960,7 +10989,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10456,
+      "kp": 10463,
       "imdb": 0
     },
     "poster": {
@@ -10992,7 +11021,7 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 5440,
+      "kp": 5441,
       "imdb": 91000
     },
     "poster": {
@@ -11022,7 +11051,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 150357,
+      "kp": 151432,
       "imdb": 0
     },
     "poster": {
@@ -11053,7 +11082,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 176471,
+      "kp": 176594,
       "imdb": 132
     },
     "poster": {
@@ -11085,7 +11114,7 @@
       "imdb": 8.2
     },
     "votes": {
-      "kp": 9662,
+      "kp": 9667,
       "imdb": 29000
     },
     "poster": {
@@ -11147,7 +11176,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7090,
+      "kp": 7091,
       "imdb": 0
     },
     "poster": {
@@ -11177,7 +11206,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 224401,
+      "kp": 224740,
       "imdb": 0
     },
     "poster": {
@@ -11239,7 +11268,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 163723,
+      "kp": 163922,
       "imdb": 0
     },
     "poster": {
@@ -11273,8 +11302,8 @@
       "imdb": 8.2
     },
     "votes": {
-      "kp": 151293,
-      "imdb": 5604
+      "kp": 151910,
+      "imdb": 5609
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10592371/6cbb9ae5-cf66-44ee-9a97-9a12653d9f77/600x900",
@@ -11306,7 +11335,7 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 44147,
+      "kp": 44151,
       "imdb": 31000
     },
     "poster": {
@@ -11336,7 +11365,7 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 16828,
+      "kp": 16830,
       "imdb": 1900
     },
     "poster": {
@@ -11368,7 +11397,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 8439,
+      "kp": 8443,
       "imdb": 14000
     },
     "poster": {
@@ -11433,8 +11462,8 @@
       "imdb": 5.8
     },
     "votes": {
-      "kp": 27533,
-      "imdb": 23518
+      "kp": 27538,
+      "imdb": 23523
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/16559d7c-4d68-46db-9cc0-5431f4aaadb5/600x900",
@@ -11465,7 +11494,7 @@
       "imdb": 7
     },
     "votes": {
-      "kp": 6995,
+      "kp": 7001,
       "imdb": 13000
     },
     "poster": {
@@ -11528,8 +11557,8 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 872860,
-      "imdb": 2162
+      "kp": 873790,
+      "imdb": 2165
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/19b9fbc8-c7f7-4eb3-a592-d089f6b8577e/600x900",
@@ -11558,7 +11587,7 @@
       "imdb": 6.2
     },
     "votes": {
-      "kp": 1519383,
+      "kp": 1520938,
       "imdb": 713
     },
     "poster": {
@@ -11588,7 +11617,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 79042,
+      "kp": 79070,
       "imdb": 205
     },
     "poster": {
@@ -11618,7 +11647,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 16079,
+      "kp": 16091,
       "imdb": 0
     },
     "poster": {
@@ -11648,7 +11677,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 200570,
+      "kp": 200775,
       "imdb": 0
     },
     "poster": {
@@ -11713,7 +11742,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 135883,
+      "kp": 136058,
       "imdb": 0
     },
     "poster": {
@@ -11774,7 +11803,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 208524,
+      "kp": 208963,
       "imdb": 0
     },
     "poster": {
@@ -11834,7 +11863,7 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 25873,
+      "kp": 25936,
       "imdb": 1800
     },
     "poster": {
@@ -11864,7 +11893,7 @@
       "imdb": 7.7
     },
     "votes": {
-      "kp": 13463,
+      "kp": 13464,
       "imdb": 3900
     },
     "poster": {
@@ -11894,7 +11923,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9436,
+      "kp": 9437,
       "imdb": 0
     },
     "poster": {
@@ -11955,7 +11984,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9707,
+      "kp": 9712,
       "imdb": 0
     },
     "poster": {
@@ -11986,7 +12015,7 @@
       "imdb": 7.7
     },
     "votes": {
-      "kp": 7777,
+      "kp": 7786,
       "imdb": 28
     },
     "poster": {
@@ -12021,7 +12050,7 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 11582,
+      "kp": 11730,
       "imdb": 678
     },
     "poster": {
@@ -12054,7 +12083,7 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 20870,
+      "kp": 20872,
       "imdb": 33863
     },
     "poster": {
@@ -12085,7 +12114,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 24903,
+      "kp": 24933,
       "imdb": 0
     },
     "poster": {
@@ -12115,8 +12144,8 @@
       "imdb": 5.7
     },
     "votes": {
-      "kp": 455086,
-      "imdb": 277
+      "kp": 456263,
+      "imdb": 278
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10893610/5352b124-117d-42fb-8d04-0e7f4776a886/600x900",
@@ -12179,8 +12208,8 @@
       "imdb": 7.9
     },
     "votes": {
-      "kp": 172634,
-      "imdb": 55026
+      "kp": 172882,
+      "imdb": 55131
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/c4f0b83c-7f52-410c-bb5c-60973c1278ae/600x900",
@@ -12209,7 +12238,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 5189,
+      "kp": 5190,
       "imdb": 2953
     },
     "poster": {
@@ -12241,7 +12270,7 @@
       "imdb": 6.3
     },
     "votes": {
-      "kp": 5134,
+      "kp": 5136,
       "imdb": 1100
     },
     "poster": {
@@ -12272,7 +12301,7 @@
       "imdb": 8.1
     },
     "votes": {
-      "kp": 7820,
+      "kp": 7838,
       "imdb": 932
     },
     "poster": {
@@ -12302,7 +12331,7 @@
       "imdb": 6
     },
     "votes": {
-      "kp": 30953,
+      "kp": 30975,
       "imdb": 49
     },
     "poster": {
@@ -12334,7 +12363,7 @@
       "imdb": 6.9
     },
     "votes": {
-      "kp": 94965,
+      "kp": 95325,
       "imdb": 173
     },
     "poster": {
@@ -12366,7 +12395,7 @@
       "imdb": 5.6
     },
     "votes": {
-      "kp": 23689,
+      "kp": 23691,
       "imdb": 35365
     },
     "poster": {
@@ -12396,7 +12425,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 13007,
+      "kp": 13013,
       "imdb": 0
     },
     "poster": {
@@ -12426,7 +12455,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 70761,
+      "kp": 70769,
       "imdb": 0
     },
     "poster": {
@@ -12455,11 +12484,11 @@
     ],
     "type": "tv-series",
     "rating": {
-      "kp": 6.8,
+      "kp": 6.7,
       "imdb": 6.5
     },
     "votes": {
-      "kp": 31843,
+      "kp": 31849,
       "imdb": 10219
     },
     "poster": {
@@ -12489,7 +12518,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10723,
+      "kp": 10725,
       "imdb": 0
     },
     "poster": {
@@ -12554,7 +12583,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 13060,
+      "kp": 13092,
       "imdb": 141
     },
     "poster": {
@@ -12584,7 +12613,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 86641,
+      "kp": 86903,
       "imdb": 0
     },
     "poster": {
@@ -12615,7 +12644,7 @@
       "imdb": 8.1
     },
     "votes": {
-      "kp": 9292,
+      "kp": 9295,
       "imdb": 13000
     },
     "poster": {
@@ -12648,7 +12677,7 @@
       "imdb": 7.3
     },
     "votes": {
-      "kp": 26877,
+      "kp": 26878,
       "imdb": 7900
     },
     "poster": {
@@ -12684,8 +12713,8 @@
       "imdb": 8.3
     },
     "votes": {
-      "kp": 50183,
-      "imdb": 212936
+      "kp": 50207,
+      "imdb": 212978
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10835644/4c94adbe-66d3-44b9-9a27-18eb522fc2fd/600x900",
@@ -12715,7 +12744,7 @@
       "imdb": 7
     },
     "votes": {
-      "kp": 7889,
+      "kp": 7920,
       "imdb": 439
     },
     "poster": {
@@ -12745,8 +12774,8 @@
       "imdb": 7.9
     },
     "votes": {
-      "kp": 33842,
-      "imdb": 6444
+      "kp": 33856,
+      "imdb": 6446
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4774061/f48de7e2-bbfb-4f93-90e9-dc4740b72aef/600x900",
@@ -12776,7 +12805,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 29530,
+      "kp": 29533,
       "imdb": 0
     },
     "poster": {
@@ -12839,8 +12868,8 @@
       "imdb": 7.4
     },
     "votes": {
-      "kp": 30635,
-      "imdb": 150014
+      "kp": 30660,
+      "imdb": 150055
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1773646/8d1b6436-0da5-4cf9-b6d7-9277688e63b4/600x900",
@@ -12872,7 +12901,7 @@
       "imdb": 7.7
     },
     "votes": {
-      "kp": 45176,
+      "kp": 45182,
       "imdb": 20000
     },
     "poster": {
@@ -12902,7 +12931,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7597,
+      "kp": 7613,
       "imdb": 0
     },
     "poster": {
@@ -12963,7 +12992,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5544,
+      "kp": 5545,
       "imdb": 0
     },
     "poster": {
@@ -12994,7 +13023,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 12146,
+      "kp": 12153,
       "imdb": 0
     },
     "poster": {
@@ -13024,7 +13053,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10581,
+      "kp": 10583,
       "imdb": 0
     },
     "poster": {
@@ -13056,7 +13085,7 @@
       "imdb": 6.8
     },
     "votes": {
-      "kp": 17867,
+      "kp": 17896,
       "imdb": 519
     },
     "poster": {
@@ -13087,7 +13116,7 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 62878,
+      "kp": 62993,
       "imdb": 7134
     },
     "poster": {
@@ -13119,8 +13148,8 @@
       "imdb": 7.8
     },
     "votes": {
-      "kp": 26129,
-      "imdb": 74008
+      "kp": 26397,
+      "imdb": 74733
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486362/c91798bb-76c0-4fea-84ff-4dfd7bfe8114/600x900",
@@ -13149,7 +13178,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 27020,
+      "kp": 27211,
       "imdb": 0
     },
     "poster": {
@@ -13182,8 +13211,8 @@
       "imdb": 8.6
     },
     "votes": {
-      "kp": 143221,
-      "imdb": 417791
+      "kp": 143292,
+      "imdb": 417998
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10768063/fb5acf4d-c57e-4bf2-96ce-cdd4e78adf63/600x900",
@@ -13245,7 +13274,7 @@
       "imdb": 5.6
     },
     "votes": {
-      "kp": 17455,
+      "kp": 17456,
       "imdb": 442
     },
     "poster": {
@@ -13275,7 +13304,7 @@
       "imdb": 6.4
     },
     "votes": {
-      "kp": 69502,
+      "kp": 69634,
       "imdb": 12
     },
     "poster": {
@@ -13305,7 +13334,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10489,
+      "kp": 10492,
       "imdb": 0
     },
     "poster": {
@@ -13336,7 +13365,7 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 44619,
+      "kp": 44830,
       "imdb": 112
     },
     "poster": {
@@ -13362,7 +13391,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6173,
+      "kp": 6208,
       "imdb": 0
     },
     "poster": {
@@ -13395,7 +13424,7 @@
       "imdb": 5.2
     },
     "votes": {
-      "kp": 426559,
+      "kp": 426831,
       "imdb": 272
     },
     "poster": {
@@ -13425,7 +13454,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 11283,
+      "kp": 11335,
       "imdb": 0
     },
     "poster": {
@@ -13457,7 +13486,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 425418,
+      "kp": 425443,
       "imdb": 0
     },
     "poster": {
@@ -13487,7 +13516,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7092,
+      "kp": 7096,
       "imdb": 0
     },
     "poster": {
@@ -13518,7 +13547,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 10360,
+      "kp": 10394,
       "imdb": 0
     },
     "poster": {
@@ -13549,7 +13578,7 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 16683,
+      "kp": 16716,
       "imdb": 668
     },
     "poster": {
@@ -13580,7 +13609,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 127602,
+      "kp": 127630,
       "imdb": 77
     },
     "poster": {
@@ -13642,7 +13671,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 72824,
+      "kp": 72927,
       "imdb": 0
     },
     "poster": {
@@ -13673,7 +13702,7 @@
       "imdb": 6.1
     },
     "votes": {
-      "kp": 5006,
+      "kp": 5007,
       "imdb": 17
     },
     "poster": {
@@ -13705,7 +13734,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 15823,
+      "kp": 15859,
       "imdb": 1900
     },
     "poster": {
@@ -13738,8 +13767,8 @@
       "imdb": 8.5
     },
     "votes": {
-      "kp": 138520,
-      "imdb": 20376
+      "kp": 138696,
+      "imdb": 20390
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/c692de39-0169-4c45-88b1-022fe1234db8/600x900",
@@ -13768,7 +13797,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6565,
+      "kp": 6567,
       "imdb": 0
     },
     "poster": {
@@ -13828,7 +13857,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5753,
+      "kp": 5757,
       "imdb": 0
     },
     "poster": {
@@ -13891,7 +13920,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 58973,
+      "kp": 59079,
       "imdb": 1700
     },
     "poster": {
@@ -13921,7 +13950,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5144,
+      "kp": 5145,
       "imdb": 0
     },
     "poster": {
@@ -13957,8 +13986,8 @@
       "imdb": 7.3
     },
     "votes": {
-      "kp": 135367,
-      "imdb": 13864
+      "kp": 135520,
+      "imdb": 13868
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/cefc0812-8400-4e1e-9a04-3bdd0f74981a/600x900",
@@ -13991,7 +14020,7 @@
       "imdb": 7
     },
     "votes": {
-      "kp": 16761,
+      "kp": 16768,
       "imdb": 20000
     },
     "poster": {
@@ -14022,7 +14051,7 @@
       "imdb": 7.5
     },
     "votes": {
-      "kp": 18948,
+      "kp": 18951,
       "imdb": 1700
     },
     "poster": {
@@ -14054,7 +14083,7 @@
       "imdb": 6.9
     },
     "votes": {
-      "kp": 11891,
+      "kp": 11895,
       "imdb": 28000
     },
     "poster": {
@@ -14084,7 +14113,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 147084,
+      "kp": 147319,
       "imdb": 0
     },
     "poster": {
@@ -14116,7 +14145,7 @@
       "imdb": 5.7
     },
     "votes": {
-      "kp": 125897,
+      "kp": 126093,
       "imdb": 86
     },
     "poster": {
@@ -14146,7 +14175,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 6372,
+      "kp": 6374,
       "imdb": 0
     },
     "poster": {
@@ -14176,7 +14205,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9807,
+      "kp": 9809,
       "imdb": 0
     },
     "poster": {
@@ -14206,7 +14235,7 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 152730,
+      "kp": 152967,
       "imdb": 59
     },
     "poster": {
@@ -14237,7 +14266,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 18849,
+      "kp": 18850,
       "imdb": 0
     },
     "poster": {
@@ -14267,7 +14296,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5906,
+      "kp": 5909,
       "imdb": 0
     },
     "poster": {
@@ -14298,7 +14327,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 19576,
+      "kp": 19829,
       "imdb": 0
     },
     "poster": {
@@ -14329,7 +14358,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 11121,
+      "kp": 11123,
       "imdb": 0
     },
     "poster": {
@@ -14359,7 +14388,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9718,
+      "kp": 9759,
       "imdb": 0
     },
     "poster": {
@@ -14389,7 +14418,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 88087,
+      "kp": 88238,
       "imdb": 0
     },
     "poster": {
@@ -14421,7 +14450,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 36972,
+      "kp": 37030,
       "imdb": 0
     },
     "poster": {
@@ -14453,7 +14482,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9375,
+      "kp": 9378,
       "imdb": 0
     },
     "poster": {
@@ -14516,7 +14545,7 @@
       "imdb": 8
     },
     "votes": {
-      "kp": 13630,
+      "kp": 13632,
       "imdb": 69000
     },
     "poster": {
@@ -14608,7 +14637,7 @@
       "imdb": 6.7
     },
     "votes": {
-      "kp": 21810,
+      "kp": 21811,
       "imdb": 6000
     },
     "poster": {
@@ -14672,8 +14701,8 @@
       "imdb": 8.4
     },
     "votes": {
-      "kp": 48929,
-      "imdb": 173643
+      "kp": 49034,
+      "imdb": 173982
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/10812607/6eb8e93e-bf8e-4637-9758-5e86138d2312/600x900",
@@ -14704,8 +14733,8 @@
       "imdb": 7.2
     },
     "votes": {
-      "kp": 48319,
-      "imdb": 44166
+      "kp": 48349,
+      "imdb": 44179
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4486454/44bc437f-aa1c-4681-9c6a-93ad3b0a3681/600x900",
@@ -14736,7 +14765,7 @@
       "imdb": 8.2
     },
     "votes": {
-      "kp": 8748,
+      "kp": 8753,
       "imdb": 25000
     },
     "poster": {
@@ -14766,7 +14795,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 9526,
+      "kp": 9562,
       "imdb": 0
     },
     "poster": {
@@ -14796,7 +14825,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 95892,
+      "kp": 96097,
       "imdb": 0
     },
     "poster": {
@@ -14832,7 +14861,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 9100,
+      "kp": 9102,
       "imdb": 32000
     },
     "poster": {
@@ -14862,7 +14891,7 @@
       "imdb": 7.3
     },
     "votes": {
-      "kp": 10316,
+      "kp": 10319,
       "imdb": 490
     },
     "poster": {
@@ -14922,7 +14951,7 @@
       "imdb": 7
     },
     "votes": {
-      "kp": 48041,
+      "kp": 48051,
       "imdb": 2800
     },
     "poster": {
@@ -15020,8 +15049,8 @@
       "imdb": 7.9
     },
     "votes": {
-      "kp": 343543,
-      "imdb": 13896
+      "kp": 343942,
+      "imdb": 13903
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/6201401/6375dcac-bf7e-40a8-9db6-2a804abd7632/600x900",
@@ -15050,7 +15079,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 8995,
+      "kp": 8997,
       "imdb": 0
     },
     "poster": {
@@ -15080,7 +15109,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 5371,
+      "kp": 5373,
       "imdb": 0
     },
     "poster": {
@@ -15112,7 +15141,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 99882,
+      "kp": 112850,
       "imdb": 0
     },
     "poster": {
@@ -15178,8 +15207,8 @@
       "imdb": 7.1
     },
     "votes": {
-      "kp": 84491,
-      "imdb": 44433
+      "kp": 84610,
+      "imdb": 44456
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1898899/b3c9830b-b8b4-4892-9de5-3f0881525dce/600x900",
@@ -15241,8 +15270,8 @@
       "imdb": 7.7
     },
     "votes": {
-      "kp": 48461,
-      "imdb": 827
+      "kp": 48468,
+      "imdb": 829
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1773646/5c9bbccd-7260-41ef-973d-8d16cb372031/600x900",
@@ -15272,7 +15301,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 7121,
+      "kp": 7184,
       "imdb": 0
     },
     "poster": {
@@ -15304,7 +15333,7 @@
       "imdb": 7.6
     },
     "votes": {
-      "kp": 11293,
+      "kp": 11294,
       "imdb": 49000
     },
     "poster": {
@@ -15334,7 +15363,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 28366,
+      "kp": 28367,
       "imdb": 0
     },
     "poster": {
@@ -15427,7 +15456,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 57198,
+      "kp": 57650,
       "imdb": 0
     },
     "poster": {
@@ -15458,7 +15487,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 19312,
+      "kp": 19320,
       "imdb": 0
     },
     "poster": {
@@ -15489,7 +15518,7 @@
       "imdb": 0
     },
     "votes": {
-      "kp": 259484,
+      "kp": 259754,
       "imdb": 0
     },
     "poster": {
@@ -15523,7 +15552,7 @@
       "imdb": 6.6
     },
     "votes": {
-      "kp": 9956,
+      "kp": 9963,
       "imdb": 12000
     },
     "poster": {
@@ -15553,8 +15582,8 @@
       "imdb": 8
     },
     "votes": {
-      "kp": 271064,
-      "imdb": 5770
+      "kp": 271213,
+      "imdb": 5773
     },
     "poster": {
       "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/4303601/3f6e7639-9f58-41a5-ab85-56d404ef7106/600x900",
@@ -15563,37 +15592,6 @@
     "logo": null,
     "year": 2021,
     "ageRating": "18+",
-    "top250": null
-  },
-  {
-    "id": 1322881,
-    "name": "Самая опасная игра",
-    "alternativeName": "Most Dangerous Game",
-    "movieLength": 7,
-    "shortDescription": "Неизлечимо больной мужчина решает принять участие в жестокой игре, надеясь, что выигрыш поможет беременной жене выжить после его смерти.",
-    "genres": [
-      "боевик",
-      "триллер"
-    ],
-    "countries": [
-      "США"
-    ],
-    "type": "tv-series",
-    "rating": {
-      "kp": 6.8,
-      "imdb": 6.6
-    },
-    "votes": {
-      "kp": 15203,
-      "imdb": 17161
-    },
-    "poster": {
-      "url": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1704946/221d8064-1932-4507-8273-b3a6e01a99d2/600x900",
-      "previewUrl": "https://cdnrrviubnyuntopbez5.svc.cdn.yandex.net/get-kinopoisk-image/1704946/221d8064-1932-4507-8273-b3a6e01a99d2/300x450"
-    },
-    "logo": null,
-    "year": 2020,
-    "ageRating": null,
     "top250": null
   }
 ]
